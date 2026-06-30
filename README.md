@@ -1,12 +1,12 @@
 # Markitdown-GUI
 
-A simple desktop-friendly web interface for [Microsoft MarkItDown](https://github.com/microsoft/markitdown). Convert documents to Markdown through your browser — no command line required.
+A simple desktop-friendly web interface for [Microsoft MarkItDown](https://github.com/microsoft/markitdown). I faced issue while trying to use the cli of microsoft's markitdown. Decided to make it a web interface, while handling any potential encoding issues in the backend.
 
 ## Features
 
 - Drag-and-drop or browse to upload a file
 - One-click conversion and automatic `.md` download
-- Runs locally on `http://127.0.0.1:8000` (your files never leave your machine)
+- Runs locally on `http://127.0.0.1:8000`
 - Server stops automatically when you close the browser tab
 
 ## Supported file types
@@ -22,16 +22,16 @@ A simple desktop-friendly web interface for [Microsoft MarkItDown](https://githu
 
 ---
 
-## Option 1: Download and run (no install)
+## Option 1: Download and run
 
 Best if you just want to use the app without Python or source code.
 
-1. Download **`markidown-gui.exe`** (single file — no other folders needed).
+1. Download **`markidown-gui.exe`**
 2. Double-click **`markitdown-gui.exe`**.
 3. Your browser opens automatically at `http://127.0.0.1:8000`.
 4. Drop a file or click to browse, then click **Convert**.
 5. The converted Markdown file downloads to your usual downloads folder.
-6. Close the browser tab when finished — the app shuts down in the background.
+6. Close the browser tab when finished
 
 > **Note:** The first launch may take a few extra seconds while the app unpacks in the background. This is normal for a single-file executable.
 
@@ -142,6 +142,8 @@ markitdown-GUI/
 The `[all]` extra for MarkItDown pulls in converters for PDF, Office formats, and more.
 
 ---
+## Note
+AI-assisted development.
 
 ## License
 

@@ -1,0 +1,43 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f6f6f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}.container{
+    width: 550px;
+    text-align: center;
+}
+
+#dropzone{
+    border: 3px dashed #999;
+    padding: 60px;
+    background: white;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+#dropzone.dragover{
+    border-color: #3b82f6;
+    background-color: #eef6ff;
+}
+
+#dropzone.has-file{
+    border-color: #22c55e;
+    background-color: #f0fdf4;
+}
+
+#status.error{
+    color: #dc2626;
+}
+
+button{
+    margin-top: 20px;
+    padding: 10px 25px;
+    font-size: 16px;
+}
+
+#status{
+    margin-top: 20px;
+}
